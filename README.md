@@ -1,4 +1,4 @@
-LonoPet
+# LonoPet
 
 LonoPet is a small handheld virtual pet built around an ESP32-S3. It has a
 240 x 320 color display, six buttons, an accelerometer, battery monitoring,
@@ -105,3 +105,25 @@ BOM.csv is the combined parts and cost sheet.
 ## License
 
 This project is released under CC0 1.0, as described in LICENSE.
+
+---
+
+## Schematics
+<img width="1034" height="526" alt="image" src="https://github.com/user-attachments/assets/edfc34f8-fb44-4029-887c-8f15c8ef5e63" />
+
+## PCB 
+<img width="481" height="612" alt="image" src="https://github.com/user-attachments/assets/741672a2-f839-4978-91a9-04369f070992" />
+<img width="491" height="600" alt="image" src="https://github.com/user-attachments/assets/f6cb355e-cf8c-4030-adc4-cd30ef4d9eb9" />
+<img width="356" height="443" alt="image" src="https://github.com/user-attachments/assets/d0c87b07-8b0d-4b87-b85a-1889e4926df6" />
+
+## CAD
+<img width="504" height="386" alt="image" src="https://github.com/user-attachments/assets/249887d6-d14d-4073-8b60-de3a74f09ba3" />
+<img width="381" height="474" alt="image" src="https://github.com/user-attachments/assets/65bdb316-fe96-44b7-85c4-363af00fbea2" />
+<img width="426" height="510" alt="image" src="https://github.com/user-attachments/assets/d728f9d0-5f1b-4d7e-aac7-b43bc5d3182f" />
+
+
+
+
+
+
+

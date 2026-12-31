@@ -1,0 +1,41 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,LCSC Part #,Designator,Footprint
+AP2112K-3.3TRG1,Part,1,0.0777,0.0777,https://www.lcsc.com/product-detail/C51118.html,,Grant,,C51118,U1,SOT-23-5
+ESP32-S3-WROOM-1U-N16R8,Part,1,4.097,4.097,https://www.lcsc.com/product-detail/C3013946.html,,Grant,,C3013946,U2,ESP32-S3-WROOM-1U
+MPU-6050,Part,1,17.348,17.348,https://www.lcsc.com/product-detail/C24112.html,,Grant,,C24112,U3,InvenSense_QFN-24_4x4mm_P0.5mm
+USBLC6-2SC6,Part,1,0.0921,0.0921,https://www.lcsc.com/product-detail/C7519.html,,Grant,,C7519,U4,SOT-23-6
+BQ24075RGTR,Part,1,0.5335,0.5335,https://www.lcsc.com/product-detail/C15464.html,,Grant,,C15464,U5,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm
+MAX17048G+T10,Part,1,1.1353,1.1353,https://www.lcsc.com/product-detail/C2682616.html,,Grant,,C2682616,U12,SON50P200X200X80-9N
+AO3400A,Part,1,0.0426,0.0426,https://www.lcsc.com/product-detail/C20917.html,,Grant,,C20917,Q2,SOT-23
+SS8050,Part,1,0.0068,0.0068,https://www.lcsc.com/product-detail/C7420370.html,,Grant,,C7420370,Q1,SOT-23
+1N4148W,Part,1,0.006,0.006,https://www.lcsc.com/product-detail/C81598.html,,Grant,,C81598,D2,D_SOD-123
+LED_RED_0603,Part,4,0.0036,0.0144,https://www.lcsc.com/product-detail/C2286.html,,Grant,,C2286,"D14, D1, D15, D16",LED_0603_1608Metric
+TYPE-C-31-M-12,Part,1,0.0975,0.0975,https://www.lcsc.com/product-detail/C165948.html,,Grant,,C165948,J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12
+S2B-PH-SM4-TB(LF)(SN),Part,1,0.1172,0.1172,https://www.lcsc.com/product-detail/C295747.html,,Grant,,C295747,J3,JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+TS-1088-AR02016,Part,8,0.0278,0.2224,https://www.lcsc.com/product-detail/C720477.html,,Grant,,C720477,"SW2, SW3",SW_SPST_TS-1088-xR020
+100nF 50V X7R 0603,Part,14,0.002,0.028,https://www.lcsc.com/product-detail/C14663.html,,Grant,,C14663,"C1, C3, C5, C8, C9, C10, C11, C12, C13, C14, C16, C17, C19, C20",C_0603_1608Metric
+1uF 50V X5R 0603,Part,3,0.0047,0.0141,https://www.lcsc.com/product-detail/C15849.html,,Grant,,C15849,"C7, C15, C24",C_0603_1608Metric
+2.2nF 50V X7R 0603,Part,1,0.0021,0.0021,https://www.lcsc.com/product-detail/C1604.html,,Grant,,C1604,C18,C_0603_1608Metric
+10uF 25V X5R 0805,Part,3,0.01,0.03,https://www.lcsc.com/product-detail/C15850.html,,Grant,,C15850,"C2, C4, C23",C_0805_2012Metric
+4.7uF 25V X5R 0805,Part,2,0.01,0.02,https://www.lcsc.com/product-detail/C1779.html,,Grant,,C1779,"C25, C26",C_0805_2012Metric
+22uF 25V X5R 0805,Part,1,0.0265,0.0265,https://www.lcsc.com/product-detail/C45783.html,,Grant,,C45783,C6,C_0805_2012Metric
+5.1k 1% 0603,Part,2,0.0006,0.0012,https://www.lcsc.com/product-detail/C23186.html,,Grant,,C23186,"R1, R2",R_0603_1608Metric
+22R 1% 0603,Part,2,0.0007,0.0014,https://www.lcsc.com/product-detail/C23345.html,,Grant,,C23345,"R3, R4",R_0603_1608Metric
+1k 1% 0603,Part,5,0.0007,0.0035,https://www.lcsc.com/product-detail/C21190.html,,Grant,,C21190,"R6, R11, R17, R29, R31",R_0603_1608Metric
+10k 1% 0603,Part,4,0.0008,0.0032,https://www.lcsc.com/product-detail/C25804.html,,Grant,,C25804,"R7, R10, R13, R16",R_0603_1608Metric
+4.7k 1% 0603,Part,2,0.0006,0.0012,https://www.lcsc.com/product-detail/C23162.html,,Grant,,C23162,"R8, R9",R_0603_1608Metric
+5.1R 1% 0805,Part,1,0.0019,0.0019,https://www.lcsc.com/product-detail/C17724.html,,Grant,,C17724,R12,R_0805_2012Metric
+1.1k 1% 0603,Part,1,0.0007,0.0007,https://www.lcsc.com/product-detail/C2906975.html,,Grant,,C2906975,R14,R_0603_1608Metric
+1.8k 1% 0603,Part,1,0.0009,0.0009,https://www.lcsc.com/product-detail/C4177.html,,Grant,,C4177,R15,R_0603_1608Metric
+100R 1% 0603,Part,2,0.0006,0.0012,https://www.lcsc.com/product-detail/C22775.html,,Grant,,C22775,"R18, R20",R_0603_1608Metric
+100k 1% 0603,Part,1,0.0006,0.0006,https://www.lcsc.com/product-detail/C25803.html,,Grant,,C25803,R19,R_0603_1608Metric
+2.0 inch TFT IPS Color LCD Display Module 2.0'' HD Bare Screen SPI Resolution 240X320 ST7789 Driver,Part,1,2.24,2.24,https://www.aliexpress.com/item/1005012691177692.html,,Grant,,,,
+MLT-8503 3V,Part,1,0.50,0.50,https://www.aliexpress.com/item/1005007218215566.html,,Paying myself,,,,
+SK6812 3535 BL,Part,1,0.50,0.50,https://www.aliexpress.com/item/32623583544.html,,Grant,,,,
+4 Layer PCB,PCB,1,8.00,8.00,,,Grant,,,,
+JLCPCB PCB Economic Assembly services (1 Side),PCB,1,93.28,93.28,,,Grant,,,,
+JLCPCB Shipping,Shipping,1,9.34,9.34,,,Grant,,,,
+Aliexpress Shipping Fee,Shipping,1,2.45,2.45,,,Grant,,,,
+Aliexpress Tax,Tax or fee,1,0.64,0.64,,,Grant,,,,
+3D Printed Enclosure,3D printed,1,7.00,7.00,,,Grant,,,,
+Total,,,,147.877,,,,,,,
+Grant total,,,,125,,,,,,,

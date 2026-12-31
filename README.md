@@ -8,7 +8,6 @@ energy, and hygiene stats that change over time, and its state is saved in the E
 The device also reacts to shaking. A hard shake wakes the pet, shows a dizzy
 animation, and slightly raises happiness.
 
----
 
 ## Features
 
@@ -20,7 +19,6 @@ animation, and slightly raises happiness.
 - Confirmation, button, and shake sounds
 - 3D-printable enclosure and KiCad PCB design
 
----
 
 ## Hardware
 
@@ -59,7 +57,10 @@ RGB LED: 48
 These are assigned near the top of Firmware/LonoPet.ino. If they do not match
 a changed board or schematic, update them there before flashing.
 
----
+
+## CAD
+
+Onshape - https://cad.onshape.com/documents/c6f785b2d9a9257b7303e3d1/w/e29e9bc39083d148a622ad4f/e/b392446693ac621c6ac09623?renderMode=0&uiState=6b36029f5a01974e4c096c17
 
 ## Using it
 
@@ -69,7 +70,6 @@ A executes the selected action. B wakes the pet if it is sleeping. A second shak
 
 Pet stats slowly decrease while it is awake. Sleeping restores energy and pauses the normal awake-time losses.
 
----
 
 ## Arduino setup
 
@@ -85,8 +85,6 @@ Install these libraries before compiling:
 The standard Arduino libraries Arduino.h, Wire.h, and Preferences.h are also
 used. Upload the sketch using the ESP32-S3 USB serial port.
 
----
-
 ## Repository layout
 
 Firmware/LonoPet.ino contains the game logic and display code.
@@ -99,14 +97,11 @@ Production contains the Gerbers, pick-and-place files, BOM for JLC PCBA and STL 
 
 BOM.csv is the combined parts and cost sheet.
 
----
 
 
 ## License
 
 This project is released under CC0 1.0, as described in LICENSE.
-
----
 
 ## Schematics
 <img width="1034" height="526" alt="image" src="https://github.com/user-attachments/assets/edfc34f8-fb44-4029-887c-8f15c8ef5e63" />
